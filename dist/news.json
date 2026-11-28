@@ -1,24 +1,36 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T08:05:45.297682+00:00",
-  "lastSuccessfulFetch": "2026-11-28T08:05:45.297682+00:00",
+  "checkedAt": "2026-11-28T20:20:47.543912+00:00",
+  "lastSuccessfulFetch": "2026-11-28T20:20:47.543912+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-11-28T08:05:45.297682+00:00",
-      "items": 7
+      "checkedAt": "2026-11-28T20:20:47.543912+00:00",
+      "items": 8
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-11-28T08:05:45.297682+00:00",
+      "checkedAt": "2026-11-28T20:20:47.543912+00:00",
       "items": 5
     }
   ],
   "items": [
+    {
+      "id": "f3d70f2740f257b6",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-11-28T10:34:58+00:00",
+      "eventDate": null,
+      "countries": [
+        "ISR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "58b7ceb1a51005c1",
       "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
@@ -979,19 +991,6 @@
       "eventDate": null,
       "countries": [
         "CHN"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "92ca9ff247094edd",
-      "title": "Europe ready for talks with Russia on ending war in Ukraine, leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-11-19T19:16:21+00:00",
-      "eventDate": null,
-      "countries": [
-        "RUS",
-        "UKR"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
