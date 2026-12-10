@@ -1,24 +1,84 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T11:43:14.530833+00:00",
-  "lastSuccessfulFetch": "2026-12-09T11:43:14.530833+00:00",
+  "checkedAt": "2026-12-10T03:22:04.528124+00:00",
+  "lastSuccessfulFetch": "2026-12-10T03:22:04.528124+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-09T11:43:14.530833+00:00",
-      "items": 16
+      "checkedAt": "2026-12-10T03:22:04.528124+00:00",
+      "items": 15
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-      "ok": false,
-      "checkedAt": "2026-12-09T11:43:14.530833+00:00",
-      "error": "ParseError"
+      "ok": true,
+      "checkedAt": "2026-12-10T03:22:04.528124+00:00",
+      "items": 2
     }
   ],
   "items": [
+    {
+      "id": "f9e09f50a23d32d3",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T21:41:34+00:00",
+      "eventDate": null,
+      "countries": [
+        "ISR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "dba091e26113d886",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T21:02:37+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "93d435af5717f8b3",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T19:25:51+00:00",
+      "eventDate": null,
+      "countries": [
+        "UKR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "65896e5cac3a46d5",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T15:45:58+00:00",
+      "eventDate": null,
+      "countries": [
+        "DEU"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "6d0092230c09a859",
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T13:41:24+00:00",
+      "eventDate": null,
+      "countries": [
+        "IND"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "168b07007d8d5ae1",
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -151,6 +211,18 @@
       "countries": [
         "USA",
         "UKR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "f535de612b069304",
+      "title": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542264",
+      "source": "Noticias ONU",
+      "publishedAt": "2026-12-08T12:00:00+00:00",
+      "eventDate": null,
+      "countries": [
+        "IRN"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     },
@@ -915,80 +987,6 @@
       "eventDate": null,
       "countries": [
         "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "d3922a33a4f666f3",
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-01T17:47:29+00:00",
-      "eventDate": null,
-      "countries": [
-        "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "d3b5c3c49a3957cb",
-      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
-      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-01T15:58:01+00:00",
-      "eventDate": null,
-      "countries": [
-        "RUS",
-        "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "6a8ec85d5dc28b55",
-      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-01T15:36:57+00:00",
-      "eventDate": null,
-      "countries": [
-        "ESP"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "fa68750eab711b50",
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-01T13:54:09+00:00",
-      "eventDate": null,
-      "countries": [
-        "DEU"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "c192617080aafa79",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-01T13:46:27+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA",
-        "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "63cc49ebe9eedd8b",
-      "title": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542232",
-      "source": "Noticias ONU",
-      "publishedAt": "2026-12-01T12:00:00+00:00",
-      "eventDate": null,
-      "countries": [
-        "ISR"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
