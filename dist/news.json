@@ -1,24 +1,60 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T04:42:20.426765+00:00",
-  "lastSuccessfulFetch": "2026-12-13T04:42:20.426765+00:00",
+  "checkedAt": "2026-12-13T21:57:37.054238+00:00",
+  "lastSuccessfulFetch": "2026-12-13T21:57:37.054238+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-13T04:42:20.426765+00:00",
-      "items": 13
+      "checkedAt": "2026-12-13T21:57:37.054238+00:00",
+      "items": 10
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-      "ok": false,
-      "checkedAt": "2026-12-13T04:42:20.426765+00:00",
-      "error": "ParseError"
+      "ok": true,
+      "checkedAt": "2026-12-13T21:57:37.054238+00:00",
+      "items": 3
     }
   ],
   "items": [
+    {
+      "id": "6c0c3bf527b1d3c8",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-13T04:13:21+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "854566d146b42003",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-13T03:36:30+00:00",
+      "eventDate": null,
+      "countries": [
+        "IND"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "f0c222c9eb51bbb7",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-13T02:25:54+00:00",
+      "eventDate": null,
+      "countries": [
+        "IND"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "19bc150115308551",
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
@@ -949,43 +985,6 @@
       "countries": [
         "RUS",
         "FRA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "4e61f0147b23a2a0",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T18:33:59+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "eed61d06ca0882ed",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T18:19:52+00:00",
-      "eventDate": null,
-      "countries": [
-        "RUS"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "ff8fec88636ee0d5",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T16:52:39+00:00",
-      "eventDate": null,
-      "countries": [
-        "MAR",
-        "DZA"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
