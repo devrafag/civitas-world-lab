@@ -1,24 +1,48 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T05:28:59.732455+00:00",
-  "lastSuccessfulFetch": "2026-12-19T05:28:59.732455+00:00",
+  "checkedAt": "2026-12-19T12:33:20.637859+00:00",
+  "lastSuccessfulFetch": "2026-12-19T12:33:20.637859+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-19T05:28:59.732455+00:00",
-      "items": 8
+      "checkedAt": "2026-12-19T12:33:20.637859+00:00",
+      "items": 9
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-19T05:28:59.732455+00:00",
+      "checkedAt": "2026-12-19T12:33:20.637859+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "9221ae2c3c768e94",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-19T11:55:10+00:00",
+      "eventDate": null,
+      "countries": [
+        "CHN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "cb97c1e13fbaf770",
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-19T07:27:23+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "8f57fdb11ffa581b",
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
@@ -961,31 +985,6 @@
       "eventDate": null,
       "countries": [
         "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "ef40cdfebef04471",
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-10T23:43:05+00:00",
-      "eventDate": null,
-      "countries": [
-        "CHN"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "5826dd277e5b5c59",
-      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-10T22:23:13+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA",
-        "PAK"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
