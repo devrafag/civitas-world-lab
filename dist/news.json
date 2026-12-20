@@ -1,24 +1,36 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T12:39:22.968253+00:00",
-  "lastSuccessfulFetch": "2026-12-20T12:39:22.968253+00:00",
+  "checkedAt": "2026-12-20T21:46:53.066271+00:00",
+  "lastSuccessfulFetch": "2026-12-20T21:46:53.066271+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-20T12:39:22.968253+00:00",
-      "items": 8
+      "checkedAt": "2026-12-20T21:46:53.066271+00:00",
+      "items": 6
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-      "ok": true,
-      "checkedAt": "2026-12-20T12:39:22.968253+00:00",
-      "items": 3
+      "ok": false,
+      "checkedAt": "2026-12-20T21:46:53.066271+00:00",
+      "error": "ParseError"
     }
   ],
   "items": [
+    {
+      "id": "c6dcc552771270a9",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-20T15:50:30+00:00",
+      "eventDate": null,
+      "countries": [
+        "UKR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "abe1efc0d9f714b4",
       "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -969,18 +981,6 @@
       "id": "233166d2c12ceeba",
       "title": "Desigualdad sanitaria, refugiados sin refugio, Ucrania, derechos humanos… Las noticias del viernes",
       "url": "https://news.un.org/feed/view/es/story/2026/12/1542288",
-      "source": "Noticias ONU",
-      "publishedAt": "2026-12-11T12:00:00+00:00",
-      "eventDate": null,
-      "countries": [
-        "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "8ed7e4ec26616945",
-      "title": "Ucrania: El número de víctimas civiles de la guerra aumenta un 60%",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542287",
       "source": "Noticias ONU",
       "publishedAt": "2026-12-11T12:00:00+00:00",
       "eventDate": null,
