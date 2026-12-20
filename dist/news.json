@@ -1,24 +1,36 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T21:30:08.472300+00:00",
-  "lastSuccessfulFetch": "2026-12-19T21:30:08.472300+00:00",
+  "checkedAt": "2026-12-20T05:20:35.997067+00:00",
+  "lastSuccessfulFetch": "2026-12-20T05:20:35.997067+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-19T21:30:08.472300+00:00",
-      "items": 10
+      "checkedAt": "2026-12-20T05:20:35.997067+00:00",
+      "items": 9
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-19T21:30:08.472300+00:00",
+      "checkedAt": "2026-12-20T05:20:35.997067+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "b0897459b50d50a2",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-20T00:05:23+00:00",
+      "eventDate": null,
+      "countries": [
+        "ISR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "863b5ae581e82e8f",
       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -971,18 +983,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "publishedAt": "2026-12-11T11:15:53+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "6834d99f25225813",
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T06:03:06+00:00",
       "eventDate": null,
       "countries": [
         "USA"
