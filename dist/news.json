@@ -1,24 +1,61 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T05:55:29.313463+00:00",
-  "lastSuccessfulFetch": "2026-12-21T05:55:29.313463+00:00",
+  "checkedAt": "2026-12-21T15:49:43.873859+00:00",
+  "lastSuccessfulFetch": "2026-12-21T15:49:43.873859+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-21T05:55:29.313463+00:00",
-      "items": 8
+      "checkedAt": "2026-12-21T15:49:43.873859+00:00",
+      "items": 10
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-21T05:55:29.313463+00:00",
+      "checkedAt": "2026-12-21T15:49:43.873859+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "6055157d4cefa543",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T14:30:59+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "5c275c6ece1da43f",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T06:24:40+00:00",
+      "eventDate": null,
+      "countries": [
+        "IND"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "7f77c5dc4bd0dcb3",
+      "title": "China detains 60 people in diseased pork scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T05:06:46+00:00",
+      "eventDate": null,
+      "countries": [
+        "CHN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "7897fa763b3e6ea7",
       "title": "US braces for storm that could bring Christmas travel disruption",
@@ -949,43 +986,6 @@
       "eventDate": null,
       "countries": [
         "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "50366b7f7c561a56",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-12T06:02:14+00:00",
-      "eventDate": null,
-      "countries": [
-        "RUS",
-        "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "ca87558896d427ad",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-12T03:54:14+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "0105510b8287ae03",
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T23:37:14+00:00",
-      "eventDate": null,
-      "countries": [
-        "IND"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
