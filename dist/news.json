@@ -1,24 +1,96 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T21:46:53.066271+00:00",
-  "lastSuccessfulFetch": "2026-12-20T21:46:53.066271+00:00",
+  "checkedAt": "2026-12-21T05:55:29.313463+00:00",
+  "lastSuccessfulFetch": "2026-12-21T05:55:29.313463+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-20T21:46:53.066271+00:00",
-      "items": 6
+      "checkedAt": "2026-12-21T05:55:29.313463+00:00",
+      "items": 8
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-      "ok": false,
-      "checkedAt": "2026-12-20T21:46:53.066271+00:00",
-      "error": "ParseError"
+      "ok": true,
+      "checkedAt": "2026-12-21T05:55:29.313463+00:00",
+      "items": 3
     }
   ],
   "items": [
+    {
+      "id": "7897fa763b3e6ea7",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T02:09:25+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "80b1f8fea3242c34",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T00:27:51+00:00",
+      "eventDate": null,
+      "countries": [
+        "ESP"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "0607d222a3241f77",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T00:12:22+00:00",
+      "eventDate": null,
+      "countries": [
+        "IND"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "cda59aa5513af239",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-20T21:06:14+00:00",
+      "eventDate": null,
+      "countries": [
+        "SAU"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "60a6b06ae00b2a9f",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-20T20:05:13+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "299b219c6c0fd948",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-20T18:20:30+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "c6dcc552771270a9",
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -914,78 +986,6 @@
       "eventDate": null,
       "countries": [
         "IND"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "a710a1e8b6ad0c57",
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T17:48:41+00:00",
-      "eventDate": null,
-      "countries": [
-        "FRA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "959640d6ed961b09",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T16:43:48+00:00",
-      "eventDate": null,
-      "countries": [
-        "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "35284842b33da97c",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T15:11:21+00:00",
-      "eventDate": null,
-      "countries": [
-        "DEU"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "72478cf7fc76db50",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T14:22:47+00:00",
-      "eventDate": null,
-      "countries": [
-        "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "4cbea65798a59885",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T12:32:25+00:00",
-      "eventDate": null,
-      "countries": [
-        "JPN"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "233166d2c12ceeba",
-      "title": "Desigualdad sanitaria, refugiados sin refugio, Ucrania, derechos humanos… Las noticias del viernes",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542288",
-      "source": "Noticias ONU",
-      "publishedAt": "2026-12-11T12:00:00+00:00",
-      "eventDate": null,
-      "countries": [
-        "UKR"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
