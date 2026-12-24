@@ -1,24 +1,74 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T23:16:11.934183+00:00",
-  "lastSuccessfulFetch": "2026-12-23T23:16:11.934183+00:00",
+  "checkedAt": "2026-12-24T06:25:15.990679+00:00",
+  "lastSuccessfulFetch": "2026-12-24T06:25:15.990679+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-23T23:16:11.934183+00:00",
-      "items": 11
+      "checkedAt": "2026-12-24T06:25:15.990679+00:00",
+      "items": 10
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-      "ok": true,
-      "checkedAt": "2026-12-23T23:16:11.934183+00:00",
-      "items": 4
+      "ok": false,
+      "checkedAt": "2026-12-24T06:25:15.990679+00:00",
+      "error": "ParseError"
     }
   ],
   "items": [
+    {
+      "id": "95b1e193f1cfa7f6",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-24T05:21:40+00:00",
+      "eventDate": null,
+      "countries": [
+        "RUS",
+        "UKR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "8b29a8cb9400fba0",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-24T04:50:47+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "e0e4f03e113c347b",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-24T03:20:17+00:00",
+      "eventDate": null,
+      "countries": [
+        "KOR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "d4103f1083f655b7",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T23:54:02+00:00",
+      "eventDate": null,
+      "countries": [
+        "UKR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "4f15e726888d972e",
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
@@ -936,55 +986,6 @@
       "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "publishedAt": "2026-12-15T17:42:03+00:00",
-      "eventDate": null,
-      "countries": [
-        "RUS",
-        "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "87fe5fc055bb8874",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-15T17:02:38+00:00",
-      "eventDate": null,
-      "countries": [
-        "DEU"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "55069ff24b617857",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-15T14:46:47+00:00",
-      "eventDate": null,
-      "countries": [
-        "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "ec230b0c7865adf9",
-      "title": "Burnham insists UK's Ukraine stance unchanged after Johnson criticism",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-15T14:05:33+00:00",
-      "eventDate": null,
-      "countries": [
-        "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "293c17ada0fe1734",
-      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-15T13:18:32+00:00",
       "eventDate": null,
       "countries": [
         "RUS",
