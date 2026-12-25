@@ -1,24 +1,73 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T06:30:54.057366+00:00",
-  "lastSuccessfulFetch": "2026-12-25T06:30:54.057366+00:00",
+  "checkedAt": "2026-12-25T18:51:24.134429+00:00",
+  "lastSuccessfulFetch": "2026-12-25T18:51:24.134429+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-25T06:30:54.057366+00:00",
-      "items": 9
+      "checkedAt": "2026-12-25T18:51:24.134429+00:00",
+      "items": 11
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-25T06:30:54.057366+00:00",
+      "checkedAt": "2026-12-25T18:51:24.134429+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "1c664f2b5312d482",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-25T17:30:13+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "133392b9d0b4e85b",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-25T16:09:00+00:00",
+      "eventDate": null,
+      "countries": [
+        "UKR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "898bbb4544b9be5b",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-25T14:55:53+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "6e48c1f1e40fa634",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-25T14:01:20+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "523362927da6fdee",
       "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
@@ -937,54 +986,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "publishedAt": "2026-12-16T19:26:16+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "fc3425478b7282a8",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T18:10:29+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "20f02d502c48233e",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T16:54:50+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "96e6a95e594d2b8a",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T16:02:12+00:00",
-      "eventDate": null,
-      "countries": [
-        "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "ea3073310ad939a8",
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T15:46:04+00:00",
       "eventDate": null,
       "countries": [
         "USA"
