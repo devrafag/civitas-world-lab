@@ -1,24 +1,60 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T18:51:24.134429+00:00",
-  "lastSuccessfulFetch": "2026-12-25T18:51:24.134429+00:00",
+  "checkedAt": "2026-12-26T06:17:06.698911+00:00",
+  "lastSuccessfulFetch": "2026-12-26T06:17:06.698911+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-25T18:51:24.134429+00:00",
-      "items": 11
+      "checkedAt": "2026-12-26T06:17:06.698911+00:00",
+      "items": 9
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-25T18:51:24.134429+00:00",
+      "checkedAt": "2026-12-26T06:17:06.698911+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "cfb81bea2bb9a5d5",
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T05:10:00+00:00",
+      "eventDate": null,
+      "countries": [
+        "JPN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "1a50a51f4c0107d9",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T04:59:12+00:00",
+      "eventDate": null,
+      "countries": [
+        "RUS"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "b4b7d56e693152fe",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T02:46:24+00:00",
+      "eventDate": null,
+      "countries": [
+        "IND"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "1c664f2b5312d482",
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
@@ -950,42 +986,6 @@
       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "publishedAt": "2026-12-17T00:18:13+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "7a1478ceb6c5e5bf",
-      "title": "Latvian security guard jailed for spying for Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T22:15:30+00:00",
-      "eventDate": null,
-      "countries": [
-        "RUS"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "26c198d2b25344c0",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T20:46:34+00:00",
-      "eventDate": null,
-      "countries": [
-        "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "7c15e3ed50154570",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T19:26:16+00:00",
       "eventDate": null,
       "countries": [
         "USA"
