@@ -1,24 +1,36 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T06:03:58.045949+00:00",
-  "lastSuccessfulFetch": "2026-12-27T06:03:58.045949+00:00",
+  "checkedAt": "2026-12-27T13:40:38.812431+00:00",
+  "lastSuccessfulFetch": "2026-12-27T13:40:38.812431+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-27T06:03:58.045949+00:00",
-      "items": 13
+      "checkedAt": "2026-12-27T13:40:38.812431+00:00",
+      "items": 14
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-27T06:03:58.045949+00:00",
+      "checkedAt": "2026-12-27T13:40:38.812431+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "bb28e622952efd44",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T08:33:11+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "e986c20bd5d1efc5",
       "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
@@ -977,18 +989,6 @@
       "eventDate": null,
       "countries": [
         "ISR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "63cfa04e8668d9c8",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T10:58:14+00:00",
-      "eventDate": null,
-      "countries": [
-        "UKR"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
