@@ -1,24 +1,36 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T22:06:12.981263+00:00",
-  "lastSuccessfulFetch": "2026-12-26T22:06:12.981263+00:00",
+  "checkedAt": "2026-12-27T06:03:58.045949+00:00",
+  "lastSuccessfulFetch": "2026-12-27T06:03:58.045949+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-26T22:06:12.981263+00:00",
+      "checkedAt": "2026-12-27T06:03:58.045949+00:00",
       "items": 13
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-26T22:06:12.981263+00:00",
+      "checkedAt": "2026-12-27T06:03:58.045949+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "e986c20bd5d1efc5",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T00:40:13+00:00",
+      "eventDate": null,
+      "countries": [
+        "ISR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "c6caf96f59b1a341",
       "title": "Hezbollah's top military commander targeted in air strike, Israel says",
@@ -977,18 +989,6 @@
       "eventDate": null,
       "countries": [
         "UKR"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "588f1c7fa9ab1f57",
-      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T10:12:48+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
