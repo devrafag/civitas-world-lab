@@ -1,24 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T22:28:42.951232+00:00",
-  "lastSuccessfulFetch": "2026-12-27T22:28:42.951232+00:00",
+  "checkedAt": "2026-12-28T06:59:53.877085+00:00",
+  "lastSuccessfulFetch": "2026-12-28T06:59:53.877085+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-27T22:28:42.951232+00:00",
+      "checkedAt": "2026-12-28T06:59:53.877085+00:00",
       "items": 7
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-27T22:28:42.951232+00:00",
+      "checkedAt": "2026-12-28T06:59:53.877085+00:00",
       "items": 3
     }
   ],
   "items": [
+    {
+      "id": "aa1b5f8143bb5033",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T23:05:52+00:00",
+      "eventDate": null,
+      "countries": [
+        "RUS",
+        "UKR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "bb28e622952efd44",
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -977,18 +990,6 @@
       "countries": [
         "USA",
         "CHN"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "37e08adebce28da5",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T15:55:52+00:00",
-      "eventDate": null,
-      "countries": [
-        "ISR"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
