@@ -1,24 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T23:42:15.170998+00:00",
-  "lastSuccessfulFetch": "2026-12-30T23:42:15.170998+00:00",
+  "checkedAt": "2026-12-31T06:54:00.872507+00:00",
+  "lastSuccessfulFetch": "2026-12-31T06:54:00.872507+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-30T23:42:15.170998+00:00",
-      "items": 9
+      "checkedAt": "2026-12-31T06:54:00.872507+00:00",
+      "items": 10
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-30T23:42:15.170998+00:00",
+      "checkedAt": "2026-12-31T06:54:00.872507+00:00",
       "items": 5
     }
   ],
   "items": [
+    {
+      "id": "d67f178c42aef0d9",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-31T05:26:06+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "7f8d4ffb3e6e1cf9",
       "title": "The 'quiet' Indian films that made a mark in 2026",
@@ -977,18 +990,6 @@
       "eventDate": null,
       "countries": [
         "CHN"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "7897fa763b3e6ea7",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T02:09:25+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
