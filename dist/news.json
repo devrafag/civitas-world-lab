@@ -1,24 +1,50 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T20:06:52.845703+00:00",
-  "lastSuccessfulFetch": "2027-01-01T20:06:52.845703+00:00",
+  "checkedAt": "2027-01-02T06:49:05.042198+00:00",
+  "lastSuccessfulFetch": "2027-01-02T06:49:05.042198+00:00",
   "sources": [
     {
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "checkedAt": "2027-01-01T20:06:52.845703+00:00",
+      "checkedAt": "2027-01-02T06:49:05.042198+00:00",
       "items": 14
     },
     {
       "name": "Noticias ONU",
       "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
       "ok": true,
-      "checkedAt": "2027-01-01T20:06:52.845703+00:00",
+      "checkedAt": "2027-01-02T06:49:05.042198+00:00",
       "items": 6
     }
   ],
   "items": [
+    {
+      "id": "0c5681c962db15ac",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2027-01-02T06:21:36+00:00",
+      "eventDate": null,
+      "countries": [
+        "USA",
+        "IRN",
+        "ISR"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
+    {
+      "id": "6f7d3211d5f6c543",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2027-01-02T03:28:53+00:00",
+      "eventDate": null,
+      "countries": [
+        "IRN"
+      ],
+      "classification": "Mención automática en titular; no verificación del acontecimiento"
+    },
     {
       "id": "157a93b234be8f32",
       "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -966,31 +992,6 @@
       "eventDate": null,
       "countries": [
         "RUS"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "9b69f4a36feeff0e",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T12:47:13+00:00",
-      "eventDate": null,
-      "countries": [
-        "USA",
-        "IRN"
-      ],
-      "classification": "Mención automática en titular; no verificación del acontecimiento"
-    },
-    {
-      "id": "26c4966914ea7fe5",
-      "title": "Ucrania: cientos de miles de niños se ven obligados a vivir su infancia bajo tierra",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542327",
-      "source": "Noticias ONU",
-      "publishedAt": "2026-12-22T12:00:00+00:00",
-      "eventDate": null,
-      "countries": [
-        "UKR"
       ],
       "classification": "Mención automática en titular; no verificación del acontecimiento"
     }
